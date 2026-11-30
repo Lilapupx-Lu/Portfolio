@@ -400,6 +400,11 @@ hr{margin:20px auto 40px auto; max-width: 90%; background-color: var(--vino);hei
   gap:20px;
 }
 
+.projects_holder_mails{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
 
 /* Tarjeta individual */
 .portfolio-item {
