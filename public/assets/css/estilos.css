@@ -402,7 +402,7 @@ hr{margin:20px auto 40px auto; max-width: 90%; background-color: var(--vino);hei
 
 .projects_holder_mails{
   display:grid;
-  grid-template-columns:repeat(4,1fr);
+  grid-template-columns:repeat(2,1fr);
   gap:20px;
 }
 
